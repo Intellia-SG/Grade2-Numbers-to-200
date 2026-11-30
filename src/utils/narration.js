@@ -9,9 +9,7 @@ export const instruct = (text) => ({ text, style: 'instruction' });
 
 export function getWonderNarration() {
   return [
-    think("Leo counted one hundred eighty-seven marbles at the school fair."),
-    ask("His friend Sarah says she has 142 stickers. How can we tell who has more without counting one by one?"),
-    say("Let's learn about numbers to two hundred and find out!"),
+    think("Leo counted one hundred eighty-seven marbles at the school fair. His friend Sarah says she has 142 stickers. How can we tell who has more without counting one by one? Let's learn about numbers to two hundred and find out!"),
   ];
 }
 

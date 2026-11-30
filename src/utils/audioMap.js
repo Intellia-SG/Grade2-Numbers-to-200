@@ -8,7 +8,7 @@ export const AUDIO_MAP = {
   "Comparing Stickers": "/audio/story_p5.mp3",
   "Greater Than Symbol": "/audio/story_p6.mp3",
   "Ordering Numbers": "/audio/story_p7.mp3",
-  "Hopalong": "/audio/station_0.mp3",
+  "Hop along": "/audio/station_0.mp3",
   "Drag the blocks": "/audio/station_1.mp3",
   "Look at both numbers": "/audio/station_2.mp3",
   "Drag the number cards": "/audio/station_3.mp3",
